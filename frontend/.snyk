@@ -1,0 +1,218 @@
+# Snyk (https://snyk.io) policy file, patches or ignores known vulnerabilities.
+version: v1.25.1
+ignore: {}
+# patches apply the minimum changes required to fix a vulnerability
+patch:
+  SNYK-JS-LODASH-567746:
+    - bnc-onboard > web3-provider-engine > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: bnc-onboard > web3-provider-engine > ethereumjs-block > async > lodash
+    - bnc-onboard > web3-provider-engine > ethereumjs-vm > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: bnc-onboard > web3-provider-engine > ethereumjs-vm > async > lodash
+    - bnc-onboard > @walletconnect/web3-provider > web3-provider-engine > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > @walletconnect/web3-provider > web3-provider-engine >
+          async > lodash
+    - styled-components > babel-plugin-styled-components > @babel/helper-annotate-as-pure > @babel/types > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          styled-components > babel-plugin-styled-components >
+          @babel/helper-annotate-as-pure > @babel/types > lodash
+    - styled-components > @babel/traverse > @babel/helper-split-export-declaration > @babel/types > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          styled-components > @babel/traverse >
+          @babel/helper-split-export-declaration > @babel/types > lodash
+    - bnc-onboard > authereum > web3-provider-engine > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: bnc-onboard > authereum > web3-provider-engine > async > lodash
+    - bnc-onboard > @walletconnect/web3-provider > web3-provider-engine > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > @walletconnect/web3-provider > web3-provider-engine >
+          ethereumjs-block > async > lodash
+    - bnc-onboard > web3-provider-engine > eth-json-rpc-middleware > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > web3-provider-engine > eth-json-rpc-middleware >
+          ethereumjs-block > async > lodash
+    - bnc-onboard > authereum > web3-provider-engine > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine > ethereumjs-block >
+          async > lodash
+    - bnc-onboard > web3-provider-engine > ethereumjs-vm > async-eventemitter > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > web3-provider-engine > ethereumjs-vm >
+          async-eventemitter > async > lodash
+    - bnc-onboard > web3-provider-engine > ethereumjs-vm > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > web3-provider-engine > ethereumjs-vm > ethereumjs-block
+          > async > lodash
+    - bnc-onboard > @walletconnect/web3-provider > web3-provider-engine > ethereumjs-vm > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > @walletconnect/web3-provider > web3-provider-engine >
+          ethereumjs-vm > async > lodash
+    - bnc-onboard > web3-provider-engine > eth-json-rpc-middleware > ethereumjs-vm > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > web3-provider-engine > eth-json-rpc-middleware >
+          ethereumjs-vm > async > lodash
+    - bnc-onboard > authereum > web3-provider-engine > ethereumjs-vm > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine > ethereumjs-vm > async
+          > lodash
+    - styled-components > @babel/traverse > @babel/helper-function-name > @babel/template > @babel/types > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          styled-components > @babel/traverse > @babel/helper-function-name >
+          @babel/template > @babel/types > lodash
+    - bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-middleware > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine >
+          eth-json-rpc-middleware > ethereumjs-block > async > lodash
+    - bnc-onboard > web3-provider-engine > eth-json-rpc-infura > eth-json-rpc-middleware > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > web3-provider-engine > eth-json-rpc-infura >
+          eth-json-rpc-middleware > ethereumjs-block > async > lodash
+    - bnc-onboard > @walletconnect/web3-provider > web3-provider-engine > ethereumjs-vm > async-eventemitter > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > @walletconnect/web3-provider > web3-provider-engine >
+          ethereumjs-vm > async-eventemitter > async > lodash
+    - bnc-onboard > web3-provider-engine > eth-json-rpc-middleware > ethereumjs-vm > async-eventemitter > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > web3-provider-engine > eth-json-rpc-middleware >
+          ethereumjs-vm > async-eventemitter > async > lodash
+    - bnc-onboard > authereum > web3-provider-engine > ethereumjs-vm > async-eventemitter > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine > ethereumjs-vm >
+          async-eventemitter > async > lodash
+    - bnc-onboard > @walletconnect/web3-provider > web3-provider-engine > ethereumjs-vm > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > @walletconnect/web3-provider > web3-provider-engine >
+          ethereumjs-vm > ethereumjs-block > async > lodash
+    - bnc-onboard > web3-provider-engine > eth-json-rpc-middleware > ethereumjs-vm > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > web3-provider-engine > eth-json-rpc-middleware >
+          ethereumjs-vm > ethereumjs-block > async > lodash
+    - bnc-onboard > authereum > web3-provider-engine > ethereumjs-vm > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine > ethereumjs-vm >
+          ethereumjs-block > async > lodash
+    - bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-middleware > ethereumjs-vm > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine >
+          eth-json-rpc-middleware > ethereumjs-vm > async > lodash
+    - bnc-onboard > web3-provider-engine > eth-json-rpc-infura > eth-json-rpc-middleware > ethereumjs-vm > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > web3-provider-engine > eth-json-rpc-infura >
+          eth-json-rpc-middleware > ethereumjs-vm > async > lodash
+    - bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-infura > eth-json-rpc-middleware > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-infura >
+          eth-json-rpc-middleware > ethereumjs-block > async > lodash
+    - bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-middleware > ethereumjs-vm > async-eventemitter > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine >
+          eth-json-rpc-middleware > ethereumjs-vm > async-eventemitter > async >
+          lodash
+    - bnc-onboard > web3-provider-engine > eth-json-rpc-infura > eth-json-rpc-middleware > ethereumjs-vm > async-eventemitter > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > web3-provider-engine > eth-json-rpc-infura >
+          eth-json-rpc-middleware > ethereumjs-vm > async-eventemitter > async >
+          lodash
+    - bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-middleware > ethereumjs-vm > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine >
+          eth-json-rpc-middleware > ethereumjs-vm > ethereumjs-block > async >
+          lodash
+    - bnc-onboard > web3-provider-engine > eth-json-rpc-infura > eth-json-rpc-middleware > ethereumjs-vm > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > web3-provider-engine > eth-json-rpc-infura >
+          eth-json-rpc-middleware > ethereumjs-vm > ethereumjs-block > async >
+          lodash
+    - bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-infura > eth-json-rpc-middleware > ethereumjs-vm > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-infura >
+          eth-json-rpc-middleware > ethereumjs-vm > async > lodash
+    - bnc-onboard > @walletconnect/web3-provider > web3-provider-engine > eth-block-tracker > @babel/plugin-transform-runtime > @babel/helper-module-imports > @babel/types > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > @walletconnect/web3-provider > web3-provider-engine >
+          eth-block-tracker > @babel/plugin-transform-runtime >
+          @babel/helper-module-imports > @babel/types > lodash
+    - bnc-onboard > authereum > web3-provider-engine > eth-block-tracker > @babel/plugin-transform-runtime > @babel/helper-module-imports > @babel/types > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine > eth-block-tracker >
+          @babel/plugin-transform-runtime > @babel/helper-module-imports >
+          @babel/types > lodash
+    - bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-infura > eth-json-rpc-middleware > ethereumjs-vm > async-eventemitter > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-infura >
+          eth-json-rpc-middleware > ethereumjs-vm > async-eventemitter > async >
+          lodash
+    - bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-infura > eth-json-rpc-middleware > ethereumjs-vm > ethereumjs-block > async > lodash:
+        patched: '2026-12-24T06:26:38.300Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          bnc-onboard > authereum > web3-provider-engine > eth-json-rpc-infura >
+          eth-json-rpc-middleware > ethereumjs-vm > ethereumjs-block > async >
+          lodash
